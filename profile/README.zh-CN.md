@@ -3,39 +3,58 @@
 </p>
 
 <p align="center">
-  <strong>我们开发跨平台应用，专注于自托管服务、文件共享和影音播放。</strong>
-</p>
-<p align="center">
-  <a href="https://github.com/orgs/HyperionAura/repositories">全部仓库</a> &nbsp;·&nbsp;
-  <a href="#与我们合作">与我们合作</a> &nbsp;·&nbsp;
-  <a href="README.md">English</a>
-</p>
-
-## 精选项目
-
-<p>
-  <img align="left" width="6%" alt="" src="assets/astrave.png">
-  <strong><a href="https://github.com/HyperionAura/Astrave/blob/main/README-zh.md">Astrave</a></strong> &nbsp;<code>Rust</code> <code>Flutter</code><br>
-  通过自己的服务器建立隧道，让外部用户能访问本地网站或 TCP 服务。<br>
-  <a href="https://github.com/HyperionAura/Astrave/releases/latest">下载</a> · <a href="https://github.com/HyperionAura/Astrave/blob/main/LICENSE">Apache 2.0</a>
+  <a href="https://github.com/orgs/HyperionAura/repositories"><img src="assets/nav/projects-zh.svg" width="32%" height="44" alt="全部仓库"></a>
+  <a href="https://github.com/HyperionAura/.github/issues/new?title=产品集成或商业授权咨询&amp;body=项目名称：%0A%0A使用场景（仅填写可公开的信息）：" title="通过公开 Issue 洽谈产品集成或商业授权"><img src="assets/nav/partnerships-zh.svg" width="32%" height="44" alt="商务合作 · 发起公开咨询"></a>
+  <a href="README.md"><img src="assets/nav/english.svg" width="32%" height="44" alt="English"></a>
 </p>
 
 <p>
-  <img align="left" width="6%" alt="" src="assets/typebittorrent.svg">
-  <strong><a href="https://github.com/HyperionAura/TypeBitTorrent/blob/main/README.zh-CN.md">TypeBitTorrent</a></strong> &nbsp;<code>Kotlin</code> <code>Rust</code><br>
-  在 Windows、Linux 和 Android 上管理 BT 下载，也能通过浏览器管理 NAS 上的下载任务。<br>
-  <a href="https://github.com/HyperionAura/TypeBitTorrent/releases/latest">下载</a> · <a href="https://github.com/HyperionAura/TypeBitTorrent/blob/main/LICENSE">PolyForm&nbsp;Perimeter</a>
+  <a href="https://github.com/HyperionAura/Astrave/blob/main/README-zh.md">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/projects/astrave-zh-small.webp">
+      <img width="100%" src="assets/projects/astrave-zh.webp" alt="Astrave · 通过自托管隧道发布本地网站或 TCP 服务。">
+    </picture>
+  </a>
 </p>
 
 <p>
-  <img align="left" width="6%" alt="" src="assets/sableen.png">
-  <strong><a href="https://github.com/HyperionAura/Sableen">Sableen</a></strong> &nbsp;<code>Flutter</code> <code>Rust</code><br>
-  无需登录即可搜索和观看短剧、漫剧，收藏和观看进度保存在本机。<br>
-  <a href="https://github.com/HyperionAura/Sableen/releases/latest">下载</a> · <a href="https://github.com/HyperionAura/Sableen/blob/main/LICENSE">PolyForm&nbsp;Noncommercial</a>
+  <a href="https://github.com/HyperionAura/TypeBitTorrent/blob/main/README.zh-CN.md">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/projects/typebittorrent-zh-small.webp">
+      <img width="100%" src="assets/projects/typebittorrent-zh.webp" alt="TypeBitTorrent · 在 Windows、Linux、Android 和 NAS 上管理 BT 下载。">
+    </picture>
+  </a>
 </p>
 
-## 与我们合作
+<p>
+  <a href="https://github.com/HyperionAura/Sableen">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/projects/sableen-zh-small.webp">
+      <img width="100%" src="assets/projects/sableen-zh.webp" alt="Sableen · 无需登录即可观看短剧和漫剧，播放进度保存在本机。">
+    </picture>
+  </a>
+</p>
 
-如需洽谈产品集成或商业授权，欢迎[发起公开咨询](https://github.com/HyperionAura/.github/issues/new?title=产品集成或商业授权咨询&body=项目名称：%0A%0A使用场景（仅填写可公开的信息）：)。请注明项目名称并简述使用场景。
+<details>
+<summary><strong>下载、许可与问题反馈</strong></summary>
+<br>
 
-反馈问题或提出改进建议，请前往 [Astrave](https://github.com/HyperionAura/Astrave/issues)、[TypeBitTorrent](https://github.com/HyperionAura/TypeBitTorrent/issues) 或 [Sableen](https://github.com/HyperionAura/Sableen/issues) 的 Issues 页面。
+<p>
+  <img align="center" width="20" alt="" src="assets/astrave.png"> &nbsp;
+  <strong>Astrave</strong> &nbsp;<code>Rust</code> <code>Flutter</code><br>
+  <a href="https://github.com/HyperionAura/Astrave/releases/latest">下载</a> · <a href="https://github.com/HyperionAura/Astrave/issues">反馈</a> · <a href="https://github.com/HyperionAura/Astrave/blob/main/LICENSE">Apache&nbsp;2.0</a>
+</p>
+
+<p>
+  <img align="center" width="20" alt="" src="assets/typebittorrent.svg"> &nbsp;
+  <strong>TypeBitTorrent</strong> &nbsp;<code>Kotlin</code> <code>Rust</code><br>
+  <a href="https://github.com/HyperionAura/TypeBitTorrent/releases/latest">下载</a> · <a href="https://github.com/HyperionAura/TypeBitTorrent/issues">反馈</a> · <a href="https://github.com/HyperionAura/TypeBitTorrent/blob/main/LICENSE">PolyForm&nbsp;Perimeter</a>
+</p>
+
+<p>
+  <img align="center" width="20" alt="" src="assets/sableen.png"> &nbsp;
+  <strong>Sableen</strong> &nbsp;<code>Flutter</code> <code>Rust</code><br>
+  <a href="https://github.com/HyperionAura/Sableen/releases/latest">下载</a> · <a href="https://github.com/HyperionAura/Sableen/issues">反馈</a> · <a href="https://github.com/HyperionAura/Sableen/blob/main/LICENSE">PolyForm&nbsp;Noncommercial</a>
+</p>
+
+</details>

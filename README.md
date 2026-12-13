@@ -12,6 +12,8 @@
 
 GitHub displays [the English profile](profile/README.md) on our organization page. When a featured project changes, update the [Chinese profile](profile/README.zh-CN.md) as well. Each project links to its latest stable release and its own license.
 
+The [project cards](profile/assets/projects) include the project name and caption in the artwork. Each card has English and Chinese (`-zh`) versions, with a `-small` layout for screens up to 640 pixels wide. Keep the image descriptions in both profiles in sync with the artwork.
+
 ## Project icons
 
 The icons in [`profile/assets`](profile/assets) come from the following projects and retain their respective licenses.
